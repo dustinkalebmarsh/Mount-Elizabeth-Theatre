@@ -86,6 +86,17 @@
       "image": "/uploads/krystle.jpg",
       "day": "01",
       "description": "Krystle Dos Santos presents A History of Motown, bringing her powerful voice and stage presence to the music and stories of the era."
+    },
+    {
+      "showTicketLink": false,
+      "youtubeUrl": "https://www.youtube.com/watch?v=f0oyHtZiJJs",
+      "time": "1:00pm",
+      "featured": false,
+      "date": "2026-12-13",
+      "title": "Movies at the MET: Polar Express",
+      "id": "polarexpress",
+      "image": "/uploads/polar-express-digital.png",
+      "description": "Merry Movies at the MET!\n\nAll aboard the Polar Express! Join us at Mount Elizabeth Theatre for a magical afternoon of Christmas movie fun with the whole family.\n\nThe Polar Express (Rated G)\nSunday, December 13 at 1 PM\nAdmission by cash donation\n\nAll proceeds will directly support theatre initiatives.\n\nA big thank you to LNG Canada for helping us bring the magic of movies to our community.\n\nWe look forward to seeing you at the MET!"
     }
   ],
   "theatrePhotos": [

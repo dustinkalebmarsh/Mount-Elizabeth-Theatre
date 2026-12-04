@@ -97,6 +97,17 @@
       "id": "polar",
       "image": "/uploads/polar-express-digital.png",
       "description": "Merry Movies at the MET!\n\nAll aboard the Polar Express! Join us at Mount Elizabeth Theatre for a magical afternoon of Christmas movie fun with the whole family.\n\nThe Polar Express (Rated G)\nSunday, December 13 at 1 PM\nAdmission by cash donation\n\nAll proceeds will directly support theatre initiatives.\n\nA big thank you to LNG Canada for helping us bring the magic of movies to our community.\n\nWe look forward to seeing you at the MET!"
+    },
+    {
+      "showTicketLink": false,
+      "youtubeUrl": "https://www.youtube.com/watch?v=UxcnYR3mcPU",
+      "time": "7:00 pm",
+      "featured": false,
+      "date": "2026-12-11",
+      "title": "Movies at the MET: The Man Who Invented Christmas ",
+      "id": "themanchristmas",
+      "image": "/uploads/themanwhoinventedchristmasdigital.png",
+      "description": "The Man Who Invented Christmas is a 2017 historical dramedy film directed by Bharat Nalluri that dramatizes the creation of Charles Dickens’ novella A Christmas Carol. ⁠ Starring Dan Stevens as Charles Dickens and Christopher Plummer as Ebenezer Scrooge, the movie uses a meta-narrative where Dickens’ characters physically appear to him as he struggles with writer’s block and financial pressure. "
     }
   ],
   "theatrePhotos": [

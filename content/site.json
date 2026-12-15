@@ -71,7 +71,7 @@
       "ticketLabel": "Tickets & more information",
       "youtubeUrl": "https://www.youtube.com/watch?v=66rhpE1-yr8",
       "time": "7:30 PM",
-      "featured": false,
+      "featured": true,
       "date": "2027-01-15",
       "url": "https://www.metconcerts.com/event-details/kca-presents-ollee-owens",
       "title": "KCA Presents: Ollee Owens",
@@ -108,6 +108,16 @@
       "image": "/uploads/krystle.jpg",
       "day": "01",
       "description": "Krystle Dos Santos presents A History of Motown, bringing her powerful voice and stage presence to the music and stories of the era."
+    },
+    {
+      "featured": false,
+      "showTicketLink": false,
+      "id": "memms-concert",
+      "date": "2026-12-17",
+      "time": "7:30PM",
+      "title": "MEMMS Christmas Band Concert ",
+      "image": "/uploads/936712702_1057630197369740_5876391452397105831_n.jpg",
+      "description": "This Thursday Night at the MET! The MEMSS Band presents their Christmas Concert."
     }
   ],
   "theatrePhotos": [

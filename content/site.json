@@ -118,6 +118,26 @@
       "title": "MEMMS Christmas Band Concert ",
       "image": "/uploads/936712702_1057630197369740_5876391452397105831_n.jpg",
       "description": "This Thursday Night at the MET! The MEMSS Band presents their Christmas Concert."
+    },
+    {
+      "featured": false,
+      "showTicketLink": false,
+      "id": "beetlejuice1",
+      "date": "2027-01-22",
+      "time": "8:00 pm",
+      "description": "Beetlejuice JR.\n\nThe MEMSS Drama Program invites you to Mount Elizabeth Theatre for two nights of spooky fun, outrageous comedy and unforgettable musical performances! Join us as our talented local students bring this delightfully strange musical to life on stage.\n\nDates: January 22 & 23, 2027 Showtime: 8:00 PM Tickets: $20, available at Bradley’s and at the door.\n\nCome out and support our local student performers!",
+      "title": "MEMSS Drama Program Presents Beetlejuice JR (Musical) ",
+      "image": "/uploads/cd0fd8d0-b454-485f-a196-ffc97b4c89c9.png"
+    },
+    {
+      "featured": false,
+      "showTicketLink": false,
+      "id": "beetlejuice2",
+      "date": "2027-01-23",
+      "time": "8:00 pm",
+      "title": "MEMSS Drama Program Presents Beetlejuice JR (Musical) ",
+      "description": "Beetlejuice JR.\n\nThe MEMSS Drama Program invites you to Mount Elizabeth Theatre for two nights of spooky fun, outrageous comedy and unforgettable musical performances! Join us as our talented local students bring this delightfully strange musical to life on stage.\n\nDates: January 22 & 23, 2027 Showtime: 8:00 PM Tickets: $20, available at Bradley’s and at the door.\n\nCome out and support our local student performers!",
+      "image": "/uploads/cd0fd8d0-b454-485f-a196-ffc97b4c89c9.png"
     }
   ],
   "theatrePhotos": [

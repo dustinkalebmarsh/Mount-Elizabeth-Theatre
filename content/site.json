@@ -73,7 +73,7 @@
       "description": "Krystle Dos Santos presents A History of Motown, bringing her powerful voice and stage presence to the music and stories of the era."
     },
     {
-      "featured": false,
+      "featured": true,
       "showTicketLink": false,
       "id": "memssconcert",
       "date": "2026-12-17",
